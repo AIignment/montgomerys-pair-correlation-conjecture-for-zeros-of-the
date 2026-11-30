@@ -6,7 +6,7 @@ title: "Formalize Montgomerys Pair Correlation Conjecture for Zeros of the Riema
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/montgomerys-pair-correlation-conjecture-for-zeros-of-the/#step-pm-071-formalize"
@@ -28,6 +28,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Montgom
 
 ### Unlocks
 
+- [[programs/montgomerys-pair-correlation-conjecture-for-zeros-of-the/frt_f33aca58de17|Push the frontier: Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function]]
 - [[programs/montgomerys-pair-correlation-conjecture-for-zeros-of-the/pm-071-frontier|Map barriers, subcases & attack frontier for Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function]]
 
 <!-- agihome:end -->
