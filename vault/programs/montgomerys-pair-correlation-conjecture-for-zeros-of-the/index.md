@@ -25,7 +25,7 @@ Prove that normalized vertical gaps between pairs of nontrivial zeros of the Rie
 
 ## Steps
 
-- [[programs/montgomerys-pair-correlation-conjecture-for-zeros-of-the/pm-071-formalize|Formalize Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function in Lean 4]] `verified` · w20
+- [[programs/montgomerys-pair-correlation-conjecture-for-zeros-of-the/pm-071-formalize|Formalize Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function in Lean 4]] `open` · w20
 - [[programs/montgomerys-pair-correlation-conjecture-for-zeros-of-the/frt_f33aca58de17|Push the frontier: Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function]] `verified` · w60
 - [[programs/montgomerys-pair-correlation-conjecture-for-zeros-of-the/pm-071-frontier|Map barriers, subcases & attack frontier for Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function]] `verifying` · w30
 - [[programs/montgomerys-pair-correlation-conjecture-for-zeros-of-the/task_d03836d0c8903ca5|Compute the exact sinc-squared probe with and without the diagonal]] `verified` · w10

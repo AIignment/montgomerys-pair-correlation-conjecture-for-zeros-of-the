@@ -4,7 +4,7 @@ type: step
 program: "montgomerys-pair-correlation-conjecture-for-zeros-of-the"
 title: "Formalize Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function in Lean 4"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 20
 downstream: 3
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/montgomerys-pair-correlation-conjecture-for-zer
 tags:
   - agihome/step
   - agihome/program/montgomerys-pair-correlation-conjecture-for-zeros-of-the
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Formalize Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function in Lean 4
 
-Program: [[programs/montgomerys-pair-correlation-conjecture-for-zeros-of-the/index|Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function]] · Status: `verified` · Kind: `think` · Weight: 20
+Program: [[programs/montgomerys-pair-correlation-conjecture-for-zeros-of-the/index|Montgomerys Pair Correlation Conjecture for Zeros of the Riemann Zeta Function]] · Status: `open` · Kind: `think` · Weight: 20
 
 ## Statement
 
